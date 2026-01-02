@@ -1,0 +1,10 @@
+body {
+    background-color: skyblue;
+    border: 5px solid yellow;
+}
+#percentageForm{
+    border:10px solid red;
+}
+.output{
+    border: 10px solid green;   
+}
